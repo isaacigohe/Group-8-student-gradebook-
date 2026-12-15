@@ -60,3 +60,31 @@ tbody.appendChild(tr);
 
   updateSummary();
 }
+
+// =========================================================
+// SPEAKER 3: Sammy Kariuki (Add-Student Form & Validation)
+// =========================================================
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const name = document.getElementById("student-name").value.trim();
+  const html = Number(document.getElementById("html-score").value);
+  const css = Number(document.getElementById("css-score").value);
+  const js = Number(document.getElementById("js-score").value);
+
+  if (!name || [html, css, js].some((n) => Number.isNaN(n) || n < 0 || n > 100)) {
+    return;
+  }
+
+  students.push({
+    id: students.length + 1,
+    name,
+    html,
+    css,
+    js,
+  });
+
+  form.reset();
+  render();
+})
+
