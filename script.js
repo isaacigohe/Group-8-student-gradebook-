@@ -23,7 +23,7 @@ function getAverage(student) {
 }
 
 // =========================================================
-// SPEAKER 2: Raymond Gathogo (Main Render Function & .fail Logic)
+// SPEAKER 2: Jordin Wangari (Main Render Function & .fail Logic)
 // =========================================================
 function render() {
   tbody.innerHTML = "";
@@ -35,27 +35,27 @@ function render() {
   visibleStudents.forEach((student) => {
     const tr = document.createElement("tr");
 
-    const nameTd = document.createElement("td");
-    nameTd.textContent = student.name;
-    tr.appendChild(nameTd);
+const nameTd = document.createElement("td");
+nameTd.textContent = student.name;
+tr.appendChild(nameTd);
 
-    ["html", "css", "js"].forEach((subject) => {
-      const td = document.createElement("td");
-      td.textContent = student[subject];
-      td.classList.add("editable");
-      enableScoreEditing(td, student, subject);
-      tr.appendChild(td);
-    });
+["html", "css", "js"].forEach((subject) => {
+  const td = document.createElement("td");
+  td.textContent = student[subject];
+  td.classList.add("editable");
+  enableScoreEditing(td, student, subject);
+  tr.appendChild(td);
+});
 
-    const avg = getAverage(student);
-    const avgTd = document.createElement("td");
-    avgTd.textContent = avg;
-    if (avg < 50) {
-      avgTd.classList.add("fail");
-    }
-    tr.appendChild(avgTd);
+const avg = getAverage(student);
+const avgTd = document.createElement("td");
+avgTd.textContent = avg;
+if (avg < 50) {
+  avgTd.classList.add("fail");
+}
+tr.appendChild(avgTd);
 
-    tbody.appendChild(tr);
+tbody.appendChild(tr);
   });
 
   updateSummary();
@@ -86,9 +86,8 @@ form.addEventListener("submit", (event) => {
 
   form.reset();
   render();
-});
+})
 
-// =========================================================
 // SPEAKER 4: Omarsharif Shurie Mumin (Inline Click-to-Edit on Enter)
 // =========================================================
 function enableScoreEditing(td, student, subject) {
@@ -116,19 +115,3 @@ function enableScoreEditing(td, student, subject) {
     });
   });
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
