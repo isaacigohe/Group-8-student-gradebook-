@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Group 8 Student Gradebook</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div>
+        <h1>Student Gradebook</h1>
+        <p id="summary">Loading students...</p>
+      </div>
+      <button id="filter-btn" type="button">Show failing only</button>
+    </header>
+
+    <section class="card">
+      <form id="student-form">
+        <input type="text" id="student-name" placeholder="Student name" required>
+        <input type="number" id="html-score" placeholder="HTML" min="0" max="100" required>
+        <input type="number" id="css-score" placeholder="CSS" min="0" max="100" required>
+        <input type="number" id="js-score" placeholder="JS" min="0" max="100" required>
+        <button type="submit">Add Student</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <p class="hint">Click any score to edit, then press Enter to save.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Student</th>
+            <th>HTML</th>
+            <th>CSS</th>
+            <th>JS</th>
+            <th>Average</th>
+          </tr>
+        </thead>
+        <tbody id="gradebook-body"></tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html
