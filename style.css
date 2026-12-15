@@ -1,0 +1,105 @@
+body {
+  background: #f5f7fa;
+  color: #1f2937;
+  padding: 24px;
+}
+
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  display: grid;
+  gap: 16px;
+}
+
+.header,
+.card {
+  background: #fff;
+  padding: 18px 20px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+#summary {
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.hint {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+
+form {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+input {
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  flex: 1;
+  min-width: 90px;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #1d4ed8;
+  color: #fff;
+  cursor: pointer;
+}
+
+#filter-btn.active {
+  background: #b91c1c;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+  background: #f9fafb;
+}
+
+td.editable {
+  cursor: pointer;
+}
+
+td.editable:hover {
+  background: #eff6ff;
+}
+
+td.editable input {
+  width: 60px;
+  padding: 4px;
+}
+
+.fail {
+  background: #fee2e2;
+  color: #b91c1c;
+  font-weight: 700;
+}
+
