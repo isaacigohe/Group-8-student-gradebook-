@@ -115,3 +115,19 @@ function enableScoreEditing(td, student, subject) {
     });
   });
 }
+// =========================================================
+//   raymond & sammy Failing Filter Toggle, Live Summary & Initial Render
+// =========================================================
+function updateSummary() {
+  const failCount = students.filter((s) => getAverage(s) < 50).length;
+  summary.textContent = `Total: ${students.length} students | Failing: ${failCount}`;
+}
+
+filterBtn.addEventListener("click", () => {
+  failingOnly = !failingOnly;
+  filterBtn.classList.toggle("active", failingOnly);
+  filterBtn.textContent = failingOnly ? "Show all students" : "Show failing only";
+  render();
+});
+
+render();
